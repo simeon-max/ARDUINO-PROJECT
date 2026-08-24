@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 77.4, "left": -39, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -32.4, "left": -5.8, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -32.4,
+      "left": 80.6,
+      "attrs": { "color": "yellow" }
+    }
+  ],
+  "connections": [
+    [ "uno:GND.1", "led1:C", "black", [ "v-76.8", "h-66.9" ] ],
+    [ "led1:A", "uno:11", "green", [ "v0" ] ],
+    [ "led2:C", "uno:GND.1", "green", [ "v0" ] ],
+    [ "led2:A", "uno:4", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
